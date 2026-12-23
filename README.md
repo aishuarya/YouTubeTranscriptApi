@@ -1,5 +1,6 @@
 # YouTube Transcript Service
 
+## Description
 Extracts YouTube video transcripts using `youtube-transcript-api`.
 
 # Run Application
